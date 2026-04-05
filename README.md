@@ -65,13 +65,8 @@
 <img src="https://img.shields.io/badge/CyberSecurity-2C3E50?style=for-the-badge&logo=hackthebox"/>
 </p>
 
----
 
-## 📊 GitHub Stats
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Sumanth-M-Poojary&show_icons=true&theme=tokyonight"/>
-</p>
 
 ---
 
